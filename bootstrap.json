@@ -3,5 +3,6 @@
   "api_base": "https://vardex.159-195-49-11.sslip.io:8460",
   "api_fallbacks": [],
   "config_path": "/v1/config",
-  "updated": "2026-12-15"
+  "updated": "2026-12-15",
+  "sig": "RoH0K4o9OmrHSssSBCWwUFeHBXRTvPFu7UNKeXiiolklvx1AotBAplD3gBVsvkeJ58MYU19N2re4c2sqLspDCQ=="
 }
