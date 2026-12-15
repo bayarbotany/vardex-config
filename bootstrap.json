@@ -4,5 +4,6 @@
   "api_fallbacks": [],
   "config_path": "/v1/config",
   "updated": "2026-12-15",
-  "sig": "RoH0K4o9OmrHSssSBCWwUFeHBXRTvPFu7UNKeXiiolklvx1AotBAplD3gBVsvkeJ58MYU19N2re4c2sqLspDCQ=="
+  "serial": 1,
+  "sig": "9f3HQCsucBN7hCNMjWwHaFqvZa0+i8I0Ih5HGK6qNjbLMQJehHr/Zocq27+f9q2wx5hW9xua6tAFT24AAHwBAw=="
 }
