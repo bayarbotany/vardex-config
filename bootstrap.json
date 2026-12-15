@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "api_base": "https://vardex.159-195-49-11.sslip.io:8460",
+  "api_fallbacks": [],
+  "config_path": "/v1/config",
+  "updated": "2026-12-15"
+}
