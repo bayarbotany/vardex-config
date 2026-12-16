@@ -1,9 +1,11 @@
 {
   "schema": 1,
-  "api_base": "https://vardex.159-195-49-11.sslip.io:8460",
-  "api_fallbacks": [],
+  "api_base": "https://api.playvardex.com:8460",
+  "api_fallbacks": [
+    "https://vardex.159-195-49-11.sslip.io:8460"
+  ],
   "config_path": "/v1/config",
-  "updated": "2026-12-15",
-  "serial": 1,
-  "sig": "9f3HQCsucBN7hCNMjWwHaFqvZa0+i8I0Ih5HGK6qNjbLMQJehHr/Zocq27+f9q2wx5hW9xua6tAFT24AAHwBAw=="
+  "updated": "2026-12-17",
+  "serial": 2,
+  "sig": "033cjaNAqnpjYebcneA9XcJTqI9iBkDItduUgsjX2R8wmbc4DFJ6NX9JVi8Yu0pP7gqbjYVl0GvLSKA0PDumDg=="
 }
